@@ -31,7 +31,18 @@ def xhtml(title,body):
     return f'<?xml version="1.0" encoding="utf-8"?><html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="en" xml:lang="en"><head><title>{html.escape(title)}</title><meta charset="utf-8"/><link rel="stylesheet" href="book.css"/></head><body>{body}</body></html>'
 EPUB_CSS='''body{font-family:Georgia,serif;line-height:1.65;margin:5%;color:#20251f}h1,h2{text-align:center;line-height:1.2;font-weight:normal}h1{font-size:1.8em;margin:2em 0 .6em}h2{font-size:1.3em;margin:0 0 2em}p{margin:0;text-indent:1.3em;orphans:2;widows:2}p:first-of-type{ text-indent:0}p.scene-break{text-align:center;text-indent:0;margin:1.8em 0}figure{margin:2em auto;page-break-inside:avoid;text-align:center}img{max-width:100%;max-height:85vh;height:auto}nav li{margin:.7em 0}.cover{text-align:center}.cover img{height:auto;max-height:90vh}.byline{text-align:center;text-indent:0;margin:1.5em 0}'''
 
-def build(source,out,source_date,story_end):
+def title_supplements(path,source_hash):
+    if path is None: return {}
+    data=json.loads(path.read_text())
+    if data.get('sourceSha256')!=source_hash: raise ValueError('Chapter titles belong to a different manuscript; review the mapping before rebuilding')
+    titles=data.get('titles')
+    if not isinstance(titles,dict) or any(not re.fullmatch(r'chapter-\d{2}',key) or not isinstance(value,str) or not value.strip() or len(value)>80 for key,value in titles.items()):
+        raise ValueError('Invalid chapter title supplement')
+    return titles.copy()
+
+def build(source,out,source_date,story_end,chapter_titles=None):
+    edition_hash=hashlib.sha256(source.read_bytes()).hexdigest()
+    supplements=title_supplements(chapter_titles,edition_hash)
     out.mkdir(parents=True,exist_ok=True);assets=out/'images';assets.mkdir(exist_ok=True)
     with zipfile.ZipFile(source) as z:
         root=ET.fromstring(z.read('word/document.xml'));paragraphs=root.findall('w:body/w:p',NS)
@@ -71,8 +82,11 @@ def build(source,out,source_date,story_end):
                     name=image_names[b.get('{'+NS['r']+'}embed')];info=next(x for x in images if x['file']=='images/'+name)
                     blocks.append({'kind':'image','id':f'image-{i}','src':info['file'],'width':info['width'],'height':info['height'],'alt':f'Illustration from {label}'})
             assert blocks and plain, f'Empty chapter {label}'
+            restored_title=supplements.pop(slug,'')
+            if subtitle and restored_title and subtitle!=restored_title: raise ValueError(f'Supplement conflicts with manuscript title for {label}')
+            subtitle=subtitle or restored_title
             chapters.append({'id':slug,'label':label,'subtitle':subtitle,'title':label+(' — '+subtitle if subtitle else ''),'words':sum(len(p.split()) for p in plain),'blocks':blocks})
-        edition_hash=hashlib.sha256(source.read_bytes()).hexdigest()
+        if supplements: raise ValueError('Chapter title supplement contains unknown chapters')
         book={'id':'wizards-bane-'+edition_hash[:12],'title':'Wizard’s Bane','author':'J Adams','sourceDate':source_date,'cover':images[0], 'chapters':chapters,'words':sum(c['words'] for c in chapters)}
         (out/'book.json').write_text(json.dumps(book,ensure_ascii=False,separators=(',',':')))
         plain='WIZARD’S BANE\nby J Adams\n\n'+ '\n\n'.join(c['label']+('\n'+c['subtitle'] if c['subtitle'] else '')+'\n\n'+'\n\n'.join(b['text'] for b in c['blocks'] if 'text' in b) for c in chapters)+'\n'
@@ -104,4 +118,4 @@ def build(source,out,source_date,story_end):
         report={'sourceSha256':edition_hash,'sourceDate':source_date,'sourceBytes':source.stat().st_size,'chapters':len(chapters),'numberedChapters':len(chapters)-2,'words':book['words'],'retainedTextParagraphs':len(kept),'images':len(images),'omittedPrintRules':removed_rules,'storyStartParagraph':headings[0],'storyEndParagraph':story_end,'nonStoryTrailingParagraphs':[i for i in range(story_end+1,len(paragraphs)) if text(paragraphs[i])],'commentsExcluded':True,'trackedInsertionsIncludedAsVisible':len(root.findall('.//w:ins',NS)),'epubBytes':(out/'wizards-bane.epub').stat().st_size}
         return report
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('source',type=Path);p.add_argument('output',type=Path);p.add_argument('--date',required=True);p.add_argument('--story-end',required=True,type=int);p.add_argument('--report',required=True,type=Path);a=p.parse_args();report=build(a.source,a.output,a.date,a.story_end);a.report.write_text(json.dumps(report,indent=2));print(json.dumps(report,indent=2))
+    p=argparse.ArgumentParser();p.add_argument('source',type=Path);p.add_argument('output',type=Path);p.add_argument('--date',required=True);p.add_argument('--story-end',required=True,type=int);p.add_argument('--report',required=True,type=Path);p.add_argument('--chapter-titles',type=Path);a=p.parse_args();report=build(a.source,a.output,a.date,a.story_end,a.chapter_titles);a.report.write_text(json.dumps(report,indent=2));print(json.dumps(report,indent=2))

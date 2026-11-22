@@ -602,6 +602,7 @@ Those were things he could talk about. He could tell his father what Vincent had
 But there was something else, and even here, alone, Samuel dared not face it.
 
 Chapter III
+Insanity
 
 Samuel no longer thought he was crazy—he knew it. Three sleepless nights had unraveled the edges of his world, tilting everything off-center. His limbs dragged at the forge, his hands clumsy and dull. Even the simplest chores on their small farm left him winded and hollow. But it wasn’t the labor that wore him down. It was the distraction—the constant, crawling sense of being watched.
 
@@ -810,6 +811,7 @@ His family was still asleep.
 He had to wake them.
 
 Chapter IV
+Inferno
 
 The small cabin had been built years ago by his father and a few loyal townsmen. It had weathered seasons of storm and snow, each beam worn but steadfast. In time, marriage and children brought modest additions—bedrooms on either side—that turned timber and nails into a home.
 
@@ -1120,6 +1122,7 @@ It was impossible to resist.
 As darkness claimed him, Samuel surrendered to the voice. He opened the last guarded place within himself and let the living warmth carry him under.
 
 Chapter V
+Homecoming
 
 Samuel drifted in darkness—weightless, unanchored. His mind lay still, smooth as glass, and his breath rose and fell in a slow, untroubled rhythm. For the first time in days—perhaps longer—he truly rested. The draft, the fire, the screaming heat, the creature in the darkness… all of it had slipped beyond reach.
 
@@ -1529,6 +1532,7 @@ Samuel stared into the flickering flame, watching it dance like a stranger.
 “No,” he whispered. “I don’t think I am.”
 
 Chapter VI
+Mythos
 
 Sitting in his father’s cart, Samuel was jostled by every rut and stone. He gripped his trunk with both hands, fighting to steady his nerves as much as the cargo.
 
@@ -1801,6 +1805,7 @@ This didn’t feel like a goodbye.
 It felt like a farewell carved in stone.
 
 Chapter VII
+Draft
 
 Samuel looked up at the old drafting house, a knot tightening in his chest. The building loomed tall and grim, its steep, shingled roof sloping like a scowl over the thick wooden frame beneath. Time had scarred its timbers, but it stood resolute—unyielding. Perched along a horizontal beam above the entrance, stone gargoyles sneered down at the town with grotesque, knowing expressions.
 
@@ -2063,6 +2068,7 @@ Samuel’s heart jolted in his chest.
 Gregori spoke at once, “Samuel, you will report to Sir Ramos on the morrow to serve as a stonemason of the Quarry of Kopos.”
 
 Chapter VIII
+Crossroads
 
 Samuel sat rigidly, his back straight, as the final child finished reciting their oath. The solemn words lingered in the still air, fading into a heavy ceremonial silence. One by one, the newly drafted children were led to the far end of the chamber—each of them branded with a single word and a bowed head. He watched them go, their faces drawn with fear, and blank with resignation.
 
@@ -2465,6 +2471,7 @@ Samuel gripped the thick black hair of the horse’s neck. “…But I took an o
 Ethan’s voice was quiet but resolute behind him. “None of that matters anymore… we’re outlaws now.”
 
 Chapter IX
+Outlaws
 
 Ethan reined the horse to a sudden halt, its hooves skidding slightly in the damp dirt. His brother scanned the treeline with sharp, deliberate focus—his soldier’s instinct screaming that something was off.
 
@@ -2885,6 +2892,7 @@ Claire screamed, her voice ragged with desperation. “He’s done nothing wrong
 The captain raised the heavy blade high above his head, his expression grim and unyielding. “In the name of King Edward,” he declared, “I, Sir Hollet, captain of the Nollonian Guard, sentence you to death—for treason against your king, the murder of his chosen servants, and blasphemy against his holy order.”
 
 Chapter X
+Broken
 
 Samuel and Ethan tore down the narrow path leading to their homestead, the first light of dawn bleeding over the jagged eastern peaks. Beneath them, their horse was a trembling mass of muscle and foam, its breath coming in ragged bursts as it pushed through the final stretch of its strength.
 
@@ -3221,6 +3229,7 @@ Samuel didn’t resist as the soldier grabbed him by the arm and hauled him up i
 Without another word, the captain spurred the horse forward. It shot away from the smoldering homestead, hooves pounding through the soot-choked air. Kremir followed, leaving the carnage and Master Wyllt behind.
 
 Chapter XI
+Undecided
 
 Samuel was relieved when Kremir had finally called for the company to make camp. They had ridden hard from dawn until dusk, and the journey had worn him down to the bone. Every muscle ached, every breath felt heavier than the last. His body was drained, but it was the weight on his spirit that truly crushed him.
 
@@ -3467,6 +3476,7 @@ Samuel gasped, his voice barely more than a whisper. “Four colors… I can’t
 Myrddin’s eyes locked onto his with fierce certainty. “I saw all of them, Samuel,” he said. “Every single one.”
 
 Chapter XII
+Decided
 
 Gregori motioned to a guard, who was soon at Samuel’s side.
 
@@ -3711,6 +3721,7 @@ Myrddin leaned forward intently. “We’ll find the truth.”
 The wizard smiled, the firelight dancing in his eyes. “The truth of who you are.”
 
 Chapter XIII
+Thaumaturge
 
 When Myrddin mentioned a detour, Samuel hadn’t imagined it would lead him into the belly of a mountain.
 
@@ -3997,6 +4008,7 @@ Aaron’s eyes bored into Samuel, then back to the old wizard. His voice dropped
 “The flame is already bonded to the boy.”
 
 Chapter XIV
+Questions
 
 The first light of dawn crept over the eastern peaks, spilling golden rays across the treetops and dissolving the lingering shadows of night. The air was brisk and clean, laced with the scent of pine needles and damp earth. A hushed stillness blanketed the camp, broken only by the distant call of birds and the soft whisper of leaves swaying in the morning breeze.
 
@@ -4217,6 +4229,7 @@ Myrddin lifted his eyes to the sky, muttering under his breath, “The fates hav
 The old wizard was silent for a long moment before answering. “The world will know you, Samuel… one way or another, the world will indeed know you.”
 
 Chapter XV
+Wayward
 
 "It's a terrible shame," Tomen said, gazing out at the ruins. "I've known John and Claire for many years. They're good people. I can't even begin to imagine what could’ve caused all of this trouble."
 
@@ -4407,6 +4420,7 @@ The warlock froze in disbelief as Ethan struggled to his feet.
 “Who are you?” the warlock asked in bewilderment, just before Ethan’s sword ripped through him, nearly tearing him in half.
 
 Chapter XVI
+Focus
 
 The forest smelled of rain, though the sky overhead was a vault of blue. The scent of the forest curled around Samuel like a mist—earthy, sharp, and cool—as if the trees themselves exhaled the storm that hadn’t come.
 
@@ -4615,6 +4629,7 @@ Samuel swallowed hard. The wind stirred gently through the leaves, as though the
 Myrddin held his gaze, then nodded slowly. “I’ll show you.”
 
 Chapter XVII
+Depth
 
 Samuel furrowed his brow, trying to decipher Myrddin's cryptic words. The wizard had a tendency to speak in riddles, leaving Samuel feeling puzzled and uncertain. This moment was no different.
 
@@ -4905,6 +4920,7 @@ Samuel looked up at him, his eyes wide with wonder. "Did I really do it?" he ask
 Myrddin laughed, his joy infectious. "Yes, you did it," he said. "A little over the top, perhaps, but you did it."
 
 Chapter XVIII
+Solance
 
 The air was still thick with the aftermath of the explosion, the scent of burning wood and smoke wafting through the air. The ground was littered with wooden debris. As Samuel looked around, he could see that the once-beautiful forest had been transformed into a wasteland of broken branches and shattered wood. The ground was scorched and blackened, the earth beneath their feet still smoking from the intense heat.
 
@@ -5059,6 +5075,7 @@ It was a moment Samuel tried to enjoy. He really was starting to like the old wi
 Samuel wanted to cast his unease aside so he could rest tonight, but this feeling had never been wrong. Myrddin had started unpacking their blankets for the night. If he sensed anything off, he didn’t give any sign. Not wanting to alert the wizard of his unfounded discomfort, he sighed and resigned himself to the fact that it would be a long, restless night.
 
 Chapter XIX
+Intrusion
 
 Samuel’s uneasiness never abated. He could feel his heart racing and his palms starting to sweat as he tried to shake the feeling of dread that settled over him.
 
@@ -5173,6 +5190,7 @@ He hesitated for a moment, his fingers tracing the intricate patterns etched int
 Duke quickly snatched the amulet from the old wizard’s hand and put it around Samuel’s neck.
 
 Chapter XX
+Nollana
 
 The bustling streets of Nollana were filled with a chaotic commotion, as heavy crowds of people bustled about their daily business. The sheer number of people milling about made it impossible to navigate the streets on horseback, forcing Myrddin to secure their horse at the city's entrance. Duke did not venture out of the forest. Myrddin said that the Yankai dislike crowded areas and prefer the relative serenity of the forest. Samuel shared the Yankai’s inclination for peaceful solitude and yearned for the tranquility of his home in Rosewood.
 
@@ -5351,6 +5369,7 @@ Jerith nodded in agreement, "Yes, Master Wyllt."
 “You should always have a plan,” Myrddin said with a wink, “...but if your plan doesn’t work out, it’s always good to have a few extras up your sleeve.”
 
 Chapter XXI
+Faith
 
 Despite the opulence of his surroundings, sleep had eluded Samuel as his racing thoughts kept him awake most of the night. He sat up in his bed, rubbing the grogginess from his eyes, and surveyed his room. Everything still felt surreal, not only was he inside of the wizard’s keep, he had his own room within it. All of it was a far cry from what he was accustomed to.
 
@@ -5499,6 +5518,7 @@ Samuel carefully lifted the amulet from around his neck and offered it to Myrddi
 “Your faith and obedience amaze me, Sam,” Myrddin said. “You’ve already succeeded, where thousands of others have failed. You’ve taught me more than I could ever teach you.”
 
 Chapter XXII
+Dogma
 
 The laboratory exuded an eerie feeling, as if it were a portal to another realm. Dim lighting from lanterns aligning the walls and candles that sat upon cluttered desks, added to the room’s arcane ambiance.
 
@@ -5627,6 +5647,7 @@ Samuel pressed his lips into a thin line, “I thought the council wouldn’t be
 The old wizard's piercing blue eyes locked onto Samuel's as he spoke with a grave tone, "Something has brought them back early."
 
 Chapter XXIII
+Council
 
 “Stand here, next to me,” Myrddin said as he emptied his water vials into his outstretched hand. The water morphed into a sphere that hovered above his palm. Myrddin moved his hands apart and the watery mass divided into two smaller spheres. Suddenly, the hovering globes of water froze solid like two crystal balls suspended in the air. Myrddin took a seat in the wizard's council chamber, settling into an ornate stone chair that depicted intricate carvings of the ocean and waves. The two crystal balls slotted themselves into the ends of the chair's arms, resting in place as Myrddin settled in.
 
@@ -5877,6 +5898,7 @@ Samuel could feel a sense of unease building within him, wondering what was happ
 Master Finstra stopped abruptly and turned to Samuel. "I have urgent matters to attend to, Samuel, and you have had enough for one day. I need you to head to your quarters and get some rest. You’ll need it.”
 
 Chapter XXIV
+Sage
 
 Samuel stood at the window in his room, gazing at the vibrant sun set. The warm colors of the sky gave him a sliver of peace, but his mind was plagued with doubts.
 
@@ -5993,6 +6015,7 @@ Darkness suffocated him with each passing moment and he felt himself surrenderin
 Darkness overshadowed him and Samuel knew that he was completely at the mercy of whatever fate awaited him.
 
 Chapter XXV
+Finstra
 
 “Samuel, Can you hear me?” a familiar voice called. Samuel’s consciousness drifted in a dark void and he found it difficult to move. He slowly opened his eyes. The world around him felt blurred and surreal, like looking through a thick fog. He was disoriented and his head throbbed painfully, making it hard to concentrate.
 
@@ -6185,6 +6208,7 @@ Samuel felt that the very weight of his words could crack open the truth. A lump
 “Yes, Master Finstra….Wyllt killed him.”
 
 Chapter XXVI
+Drake
 
 The night pressed close around the camp, heavy with the scent of pine and the hush of distant crickets. A restless wind swept down from the mountains, teasing sparks from the fire and carrying them up into the night sky. Myrddin pulled his cloak tighter and studied the man across from him.
 
@@ -6429,6 +6453,7 @@ Nine words. That was all it took to undo a lifetime.
 The boy confirmed our suspicions, Myrddin is a traitor.
 
 Chapter XXVII
+Tested
 
 “If the flame is truly bonded to him, he should be able to bring it forth,” Titus muttered to Finstra.”
 
@@ -6571,6 +6596,7 @@ Samuel shook his head.
 “Our era of peace will shortly come, but not before great trials.”  The wizard fixed his powerful gaze upon the young boy, “I need you to be strong for those trials, Samuel. Take some time to prepare yourself and strengthen your resolve.” Master Finstra stood and started for the door. “Be ready.”
 
 Chapter XXVIII
+Serenity
 
 Samuel sat in the empty council room for some time considering Master Finstra’s words. Be ready, he thought with a resigned sigh. Easier said than done. How could anyone prepare for such things? It seemed to Samuel that events unfolded around him regardless of his wishes. He wasn’t sure of where he needed to be, but figured if there was any place that could help him strengthen his resolve, it would be the gardens. The serenity there might offer him some peace.
 
@@ -6757,6 +6783,7 @@ The two guards produced thick, heavy chains with rusted shackles, and quickly cl
 Titus’s face was a mask of unyielding resolve, his features stern, and his expression unforgiving. His powerful orange eyes bore into Ethan with a fiery intensity, devoid of any sympathy or remorse. “In the name of King Edwards and by authority of the Council of Nollana, you are under arrest for treason and murder!”
 
 Chapter XXIX
+Exile
 
 In the dimly lit sanctum of her private study, Mistress Gennivier Vargas lingered over an occult relic resting on a velvet-lined pedestal. Its mysterious aura weighed heavily upon her conscience, urging her to act swiftly.
 
@@ -6885,6 +6912,7 @@ Stunned, Myrddin gaped at his old friend.
 “Well, don’t be so surprised, Myrddin!” Gennivier said. “It was your idea after all. If there is anyone that can help us figure this out, it is the Thurmaturge.”
 
 Chapter XXX
+Constrained
 
 The oppressive air within the dungeon cell clung to the dank stone walls, carrying the unmistakable scent of mildew and decay. The scent was pervasive, hanging thick in the poorly ventilated space.
 
@@ -7033,6 +7061,7 @@ Ethan paused for a moment, gathering his thoughts. “Sam,” he began, “I kno
 Samuel stared at his brother intently. “I will get you out of here Ethan…or I will die trying.”
 
 Chapter XXXI
+Roarc
 
 In the dim, echoing depths of the caves of Roarc, Sorceress Gennivier held the glass orb in her outstretched hand before the Thaumaturge. The orb nestled itself perfectly in her slender palm. Its surface, flawlessly smooth and cool, glinted faintly in the scant light filtering through the cavern. Inside the orb, dark, swirling mists churned like storm clouds, ever-shifting and transforming in a mesmerizing dance. A faint black aura emanated from it that pulsated gently with a strange dark energy.
 
@@ -7173,6 +7202,7 @@ His expression quickly shifted, years of anger and frustration became clearly ev
 Suddenly, a small blue ball of light appeared, its soft glow dimly penetrating the thick darkness that filled the cavern. Myrddin squinted, just able to make out the light hovering above Aaron’s outstretched hand. The ethereal blue light flickered like a ghostly flame, casting an eerie glow on Aaron’s face. He gave a short, dismal laugh, his eyes gleaming with anticipation. “I can’t wait to see the look on that slithering little snake’s face.”
 
 Chapter XXXII
+Thorns
 
 “Samuel….”
 
@@ -7333,6 +7363,7 @@ Flailing awkwardly, Samuel barely managed to brace himself as he crashed to the 
 Suddenly, the cold reality of his predicament sank like a stone in the pit of his stomach.
 
 Chapter XXXIII
+Banished
 
 Deep in the shadowed outskirts of Nollana, Myrddin sat alone, a solitary figure cloaked in twilight and regret. The forest pressed in around him, ancient boughs groaning against the wind as if whispering judgment for the crimes laid upon him. The air was brittle with late autumn’s cruel touch; each breath left his lips as a pale mist, fading as swiftly as his claim to honor.
 

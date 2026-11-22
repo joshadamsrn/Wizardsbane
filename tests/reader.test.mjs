@@ -18,4 +18,15 @@ test('saved places survive reload only for the matching edition and a valid chap
  assert.equal(routeFromHash('#invalid',book).chapter,'cover');
 });
 test('chapter search supports names and numeric chapter numbers',()=>{assert.ok(chapterMatches(book.chapters[46],'46'));assert.ok(chapterMatches(book.chapters[1],'power'));assert.equal(chapterMatches(book.chapters[11],'1'),false);});
+test('all numbered chapters expose their titles in contents and title search',()=>{
+ const restored=JSON.parse(readFileSync(new URL('../chapter-titles.json',import.meta.url))).titles;
+ for(const chapter of book.chapters.filter(c=>c.id.startsWith('chapter-'))){
+  assert.ok(chapter.subtitle,chapter.id+' has a heading title');
+  assert.equal(chapter.title,chapter.label+' — '+chapter.subtitle);
+  assert.ok(chapterMatches(chapter,chapter.subtitle));
+  if(restored[chapter.id])assert.equal(chapter.subtitle,restored[chapter.id]);
+ }
+ assert.equal(book.chapters[3].title,'Chapter III — Insanity');
+ assert.equal(book.chapters[33].title,'Chapter XXXIII — Banished');
+});
 test('settings tolerate malformed stored preferences',()=>{assert.deepEqual(normalizePrefs({size:999,theme:'bad',font:'bad',leading:'bad',art:false}),{size:30,theme:'paper',font:'serif',leading:'1.65',art:false});assert.equal(normalizePrefs({size:-2}).size,16);});
