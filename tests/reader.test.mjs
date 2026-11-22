@@ -1,0 +1,21 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {normalizePrefs,routeFromHash,validPlace,chapterMatches} from '../reader-model.js';
+const book=JSON.parse(readFileSync(new URL('../book.json',import.meta.url)));
+test('edition has the new 46-chapter structure and complete narrative boundaries',()=>{
+ assert.equal(book.chapters.length,48);assert.equal(book.chapters[0].id,'prologue');assert.equal(book.chapters.at(-1).id,'epilogue');
+ assert.equal(book.chapters[1].subtitle,'Power');assert.equal(book.chapters[2].subtitle,'Choices');assert.equal(book.chapters[46].subtitle,'Chance');
+ assert.ok(book.chapters[0].blocks[0].text.startsWith('The sword was still lodged inside him.'));
+ assert.ok(book.chapters.at(-1).blocks.at(-1).text.includes('the mysteries of the vault will die with me'));
+ assert.equal(new Set(book.chapters.flatMap(c=>c.blocks.map(b=>b.id))).size,book.chapters.flatMap(c=>c.blocks).length);
+});
+test('saved places survive reload only for the matching edition and a valid chapter',()=>{
+ const chapter=book.chapters[1],paragraph=chapter.blocks[8].id,place={edition:book.id,chapter:chapter.id,paragraph};
+ assert.deepEqual(validPlace(place,book),place);assert.equal(validPlace({...place,edition:'old-edition'},book),null);assert.equal(validPlace({...place,chapter:'chapter-99'},book),null);
+ assert.deepEqual(routeFromHash('#'+chapter.id+'/'+paragraph,book),{chapter:chapter.id,paragraph});
+ assert.deepEqual(routeFromHash('#chapter-01/missing',book),{chapter:'chapter-01',paragraph:''});
+ assert.equal(routeFromHash('#invalid',book).chapter,'cover');
+});
+test('chapter search supports names and numeric chapter numbers',()=>{assert.ok(chapterMatches(book.chapters[46],'46'));assert.ok(chapterMatches(book.chapters[1],'power'));assert.equal(chapterMatches(book.chapters[11],'1'),false);});
+test('settings tolerate malformed stored preferences',()=>{assert.deepEqual(normalizePrefs({size:999,theme:'bad',font:'bad',leading:'bad',art:false}),{size:30,theme:'paper',font:'serif',leading:'1.65',art:false});assert.equal(normalizePrefs({size:-2}).size,16);});

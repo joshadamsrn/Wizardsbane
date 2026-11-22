@@ -1,0 +1,5 @@
+export const DEFAULT_PREFS={size:20,theme:'paper',font:'serif',leading:'1.65',art:true};
+export function normalizePrefs(raw={}){return {size:Math.max(16,Math.min(30,Number(raw.size)||20)),theme:['paper','sepia','night'].includes(raw.theme)?raw.theme:'paper',font:raw.font==='sans'?'sans':'serif',leading:raw.leading==='1.9'?'1.9':'1.65',art:raw.art!==false};}
+export function routeFromHash(hash,book){const parts=hash.replace(/^#/,'').split('/');const c=book.chapters.find(c=>c.id===parts[0]);return c?{chapter:c.id,paragraph:c.blocks.some(b=>b.id===parts[1])?parts[1]:''}:{chapter:'cover',paragraph:''};}
+export function validPlace(raw,book){if(!raw||raw.edition!==book.id)return null;const c=book.chapters.find(c=>c.id===raw.chapter);return c?{edition:book.id,chapter:c.id,paragraph:c.blocks.some(b=>b.id===raw.paragraph)?raw.paragraph:''}:null;}
+export function chapterMatches(chapter,query){const q=query.trim().toLowerCase();if(!q)return true;return chapter.title.toLowerCase().includes(q)||(chapter.id.startsWith('chapter-')&&Number(chapter.id.slice(8))===Number(q));}
