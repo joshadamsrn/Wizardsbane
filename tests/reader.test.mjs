@@ -5,6 +5,7 @@ import {normalizePrefs,routeFromHash,validPlace,chapterMatches} from '../reader-
 const book=JSON.parse(readFileSync(new URL('../book.json',import.meta.url)));
 test('edition has the new 46-chapter structure and complete narrative boundaries',()=>{
  assert.equal(book.chapters.length,48);assert.equal(book.chapters[0].id,'prologue');assert.equal(book.chapters.at(-1).id,'epilogue');
+ assert.equal(book.cover,null);assert.equal(book.chapters.flatMap(c=>c.blocks).filter(b=>b.kind==='image').length,0);
  assert.equal(book.chapters[1].subtitle,'Power');assert.equal(book.chapters[2].subtitle,'Choices');assert.equal(book.chapters[46].subtitle,'Chance');
  assert.ok(book.chapters[0].blocks[0].text.startsWith('The sword was still lodged inside him.'));
  assert.ok(book.chapters.at(-1).blocks.at(-1).text.includes('the mysteries of the vault will die with me'));
@@ -29,4 +30,4 @@ test('all numbered chapters expose their titles in contents and title search',()
  assert.equal(book.chapters[3].title,'Chapter III — Insanity');
  assert.equal(book.chapters[33].title,'Chapter XXXIII — Banished');
 });
-test('settings tolerate malformed stored preferences',()=>{assert.deepEqual(normalizePrefs({size:999,theme:'bad',font:'bad',leading:'bad',art:false}),{size:30,theme:'paper',font:'serif',leading:'1.65',art:false});assert.equal(normalizePrefs({size:-2}).size,16);});
+test('settings tolerate malformed stored preferences',()=>{assert.deepEqual(normalizePrefs({size:999,theme:'bad',font:'bad',leading:'bad'}),{size:30,theme:'paper',font:'serif',leading:'1.65'});assert.equal(normalizePrefs({size:-2}).size,16);});

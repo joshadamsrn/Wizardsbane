@@ -5,7 +5,7 @@ Never uploads the source, comments, revision identities, or reference notes.
 Pass the final story paragraph explicitly after reviewing the source boundary.
 """
 from pathlib import Path
-import argparse, hashlib, html, io, json, re, zipfile
+import argparse, hashlib, html, io, json, re, shutil, zipfile
 import xml.etree.ElementTree as ET
 from PIL import Image, ImageOps
 
@@ -43,7 +43,9 @@ def title_supplements(path,source_hash):
 def build(source,out,source_date,story_end,chapter_titles=None):
     edition_hash=hashlib.sha256(source.read_bytes()).hexdigest()
     supplements=title_supplements(chapter_titles,edition_hash)
-    out.mkdir(parents=True,exist_ok=True);assets=out/'images';assets.mkdir(exist_ok=True)
+    out.mkdir(parents=True,exist_ok=True);assets=out/'images'
+    if assets.exists(): shutil.rmtree(assets)
+    assets.mkdir()
     with zipfile.ZipFile(source) as z:
         root=ET.fromstring(z.read('word/document.xml'));paragraphs=root.findall('w:body/w:p',NS)
         if root.findall('.//w:tbl',NS) or root.findall('.//w:txbxContent',NS): raise ValueError('Review table or text-box content before conversion')
@@ -64,12 +66,12 @@ def build(source,out,source_date,story_end,chapter_titles=None):
         for position,start in enumerate(headings):
             end=headings[position+1] if position+1<len(headings) else story_end+1
             label=text(paragraphs[start]);slug='prologue' if position==0 else 'epilogue' if position==len(headings)-1 else f'chapter-{position:02d}'
-            subtitle='';blocks=[];plain=[];body_started=False
+            subtitle='';blocks=[];plain=[];body_started=False;restored_title=supplements.pop(slug,'')
             kept.append(start)
             for i in range(start+1,end):
                 p=paragraphs[i];t=text(p)
                 if t and re.fullmatch(r'[_─━—-]{5,}',t): removed_rules.append(i);continue
-                if t and not body_started and len(t)<80 and val(p.find('w:pPr/w:jc',NS))=='center' and not re.fullmatch(r'[.·…*\s]+',t):
+                if t and not body_started and len(t)<80 and val(p.find('w:pPr/w:jc',NS))=='center' and not re.fullmatch(r'[.·…*\s]+',t) and (not restored_title or t==restored_title):
                     subtitle=t;kept.append(i);continue
                 if t:
                     body_started=True;kept.append(i);plain.append(t)
@@ -82,12 +84,11 @@ def build(source,out,source_date,story_end,chapter_titles=None):
                     name=image_names[b.get('{'+NS['r']+'}embed')];info=next(x for x in images if x['file']=='images/'+name)
                     blocks.append({'kind':'image','id':f'image-{i}','src':info['file'],'width':info['width'],'height':info['height'],'alt':f'Illustration from {label}'})
             assert blocks and plain, f'Empty chapter {label}'
-            restored_title=supplements.pop(slug,'')
             if subtitle and restored_title and subtitle!=restored_title: raise ValueError(f'Supplement conflicts with manuscript title for {label}')
             subtitle=subtitle or restored_title
             chapters.append({'id':slug,'label':label,'subtitle':subtitle,'title':label+(' — '+subtitle if subtitle else ''),'words':sum(len(p.split()) for p in plain),'blocks':blocks})
         if supplements: raise ValueError('Chapter title supplement contains unknown chapters')
-        book={'id':'wizards-bane-'+edition_hash[:12],'title':'Wizard’s Bane','author':'J Adams','sourceDate':source_date,'cover':images[0], 'chapters':chapters,'words':sum(c['words'] for c in chapters)}
+        book={'id':'wizards-bane-'+edition_hash[:12],'title':'Wizard’s Bane','author':'J Adams','sourceDate':source_date,'cover':images[0] if images else None,'chapters':chapters,'words':sum(c['words'] for c in chapters)}
         (out/'book.json').write_text(json.dumps(book,ensure_ascii=False,separators=(',',':')))
         plain='WIZARD’S BANE\nby J Adams\n\n'+ '\n\n'.join(c['label']+('\n'+c['subtitle'] if c['subtitle'] else '')+'\n\n'+'\n\n'.join(b['text'] for b in c['blocks'] if 'text' in b) for c in chapters)+'\n'
         (out/'wizards-bane.txt').write_text(plain)
@@ -96,7 +97,8 @@ def build(source,out,source_date,story_end,chapter_titles=None):
             epub.writestr('mimetype','application/epub+zip',compress_type=zipfile.ZIP_STORED)
             epub.writestr('META-INF/container.xml','<?xml version="1.0"?><container version="1.0" xmlns="urn:oasis:names:tc:opendocument:xmlns:container"><rootfiles><rootfile full-path="EPUB/package.opf" media-type="application/oebps-package+xml"/></rootfiles></container>')
             epub.writestr('EPUB/book.css',EPUB_CSS)
-            epub.writestr('EPUB/cover.xhtml',xhtml('Wizard’s Bane',f'<section class="cover"><img src="images/cover.jpg" alt="Wizard’s Bane book cover"/><h1>Wizard’s Bane</h1><p class="byline">A novel by J Adams</p></section>'))
+            cover_art='<img src="images/cover.jpg" alt="Wizard’s Bane book cover"/>' if images else ''
+            epub.writestr('EPUB/cover.xhtml',xhtml('Wizard’s Bane',f'<section class="cover">{cover_art}<h1>Wizard’s Bane</h1><p class="byline">A novel by J Adams</p></section>'))
             for im in images: epub.write(out/im['file'],'EPUB/'+im['file'])
             for c in chapters:
                 body=f'<h1>{html.escape(c["label"])}</h1>'+ (f'<h2>{html.escape(c["subtitle"])}</h2>' if c['subtitle'] else '')
@@ -112,7 +114,8 @@ def build(source,out,source_date,story_end,chapter_titles=None):
             manifest+=''.join(f'<item id="img{i}" href="{im["file"]}" media-type="image/jpeg"'+(' properties="cover-image"' if i==0 else '')+'/>' for i,im in enumerate(images))
             manifest+=''.join(f'<item id="{c["id"]}" href="{c["id"]}.xhtml" media-type="application/xhtml+xml"/>' for c in chapters)
             spine='<itemref idref="cover"/>'+''.join(f'<itemref idref="{c["id"]}"/>' for c in chapters)
-            epub.writestr('EPUB/package.opf',f'<?xml version="1.0"?><package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="book-id" xml:lang="en"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:identifier id="book-id">urn:sha256:{edition_hash}</dc:identifier><dc:title>Wizard’s Bane</dc:title><dc:creator>J Adams</dc:creator><dc:language>en</dc:language><meta property="dcterms:modified">{source_date}T00:00:00Z</meta><meta name="cover" content="img0"/></metadata><manifest>{manifest}</manifest><spine toc="ncx">{spine}</spine></package>')
+            cover_meta='<meta name="cover" content="img0"/>' if images else ''
+            epub.writestr('EPUB/package.opf',f'<?xml version="1.0"?><package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="book-id" xml:lang="en"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:identifier id="book-id">urn:sha256:{edition_hash}</dc:identifier><dc:title>Wizard’s Bane</dc:title><dc:creator>J Adams</dc:creator><dc:language>en</dc:language><meta property="dcterms:modified">{source_date}T00:00:00Z</meta>{cover_meta}</metadata><manifest>{manifest}</manifest><spine toc="ncx">{spine}</spine></package>')
         expected=[i for i in range(headings[0],story_end+1) if text(paragraphs[i]) and i not in removed_rules]
         assert sorted(kept)==expected,'A nonempty story paragraph was lost or duplicated'
         report={'sourceSha256':edition_hash,'sourceDate':source_date,'sourceBytes':source.stat().st_size,'chapters':len(chapters),'numberedChapters':len(chapters)-2,'words':book['words'],'retainedTextParagraphs':len(kept),'images':len(images),'omittedPrintRules':removed_rules,'storyStartParagraph':headings[0],'storyEndParagraph':story_end,'nonStoryTrailingParagraphs':[i for i in range(story_end+1,len(paragraphs)) if text(paragraphs[i])],'commentsExcluded':True,'trackedInsertionsIncludedAsVisible':len(root.findall('.//w:ins',NS)),'epubBytes':(out/'wizards-bane.epub').stat().st_size}
