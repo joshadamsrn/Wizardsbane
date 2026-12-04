@@ -4,3 +4,8 @@
 @media print{.reader-bar,.reading-track,.reader-footer,.chapter-nav,.skip,dialog,#notice{display:none!important}.chapter{max-width:none;padding:0}.story{font-size:12pt;color:#000}.story figure{max-width:45%}body{background:white}}
 .text-cover{width:310px;aspect-ratio:2/3;border:1px solid var(--line);border-radius:2px;box-shadow:8px 18px 40px #0003;background:linear-gradient(145deg,var(--panel),var(--page));display:flex;flex-direction:column;align-items:center;justify-content:center;font:normal clamp(36px,4vw,54px)/1.05 Georgia,serif;letter-spacing:-.035em;text-align:center}.text-cover em{font-weight:normal;color:var(--accent)}.text-cover small{margin-top:38px;font:600 10px/1 system-ui,sans-serif;letter-spacing:.22em;color:var(--muted)}
 @media(max-width:650px){.text-cover{width:175px;font-size:34px}.text-cover small{margin-top:24px;font-size:8px}}
+
+/* Professional novel typography: book-style paragraphs without web-page gaps. */
+.story{hyphens:auto;text-rendering:optimizeLegibility;font-kerning:normal;font-variant-ligatures:common-ligatures}
+.story p{margin:0;text-indent:1.3em}
+.story>p:first-child,.story .scene-break,.story .scene-break+p{text-indent:0}

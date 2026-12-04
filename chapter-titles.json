@@ -1,7 +1,7 @@
 {
-  "sourceSha256": "200b31bd2a5a5f38ea61fadce92c5c0389b07d94cf8e7f8a193cc5cd2d9723b6",
+  "sourceSha256": "fd8df4c112c6d81a209544ad8a256fa8c3dbda5499a3e95153574b5b6c261ee7",
   "provenance": "Titles from the earlier published 44-chapter EPUB, matched to the corresponding narrative in the current text-only 46-chapter manuscript. The current first two chapters are Power and Choices. Existing manuscript titles take precedence.",
-  "previousEditionSha256": "5f02c51bb0c1278510a6d6e6ba5212aca592290b62149a6bf7410985d1b5b617",
+  "previousEditionSha256": "200b31bd2a5a5f38ea61fadce92c5c0389b07d94cf8e7f8a193cc5cd2d9723b6",
   "titles": {
     "chapter-03": "Insanity",
     "chapter-04": "Inferno",
