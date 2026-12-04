@@ -5,7 +5,9 @@ import {normalizePrefs,routeFromHash,validPlace,chapterMatches} from '../reader-
 const book=JSON.parse(readFileSync(new URL('../book.json',import.meta.url)));
 test('edition has the new 46-chapter structure and complete narrative boundaries',()=>{
  assert.equal(book.chapters.length,48);assert.equal(book.chapters[0].id,'prologue');assert.equal(book.chapters.at(-1).id,'epilogue');
- assert.equal(book.cover,null);assert.equal(book.chapters.flatMap(c=>c.blocks).filter(b=>b.kind==='image').length,0);
+ assert.deepEqual(book.cover,{file:'images/cover.jpg',width:1024,height:1536});
+ assert.ok(readFileSync(new URL('../images/cover.jpg',import.meta.url)).length>0);
+ assert.equal(book.chapters.flatMap(c=>c.blocks).filter(b=>b.kind==='image').length,0);
  assert.equal(book.chapters[1].subtitle,'Power');assert.equal(book.chapters[2].subtitle,'Choices');assert.equal(book.chapters[46].subtitle,'Chance');
  assert.ok(book.chapters[0].blocks[0].text.startsWith('The sword was still lodged inside him.'));
  assert.ok(book.chapters.at(-1).blocks.at(-1).text.includes('the mysteries of the vault will die with me'));

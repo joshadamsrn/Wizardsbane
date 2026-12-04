@@ -40,12 +40,19 @@ def title_supplements(path,source_hash):
         raise ValueError('Invalid chapter title supplement')
     return titles.copy()
 
-def build(source,out,source_date,story_end,chapter_titles=None):
+def build(source,out,source_date,story_end,chapter_titles=None,cover_path=None):
     edition_hash=hashlib.sha256(source.read_bytes()).hexdigest()
     supplements=title_supplements(chapter_titles,edition_hash)
+    cover_bytes=cover_path.read_bytes() if cover_path else None
     out.mkdir(parents=True,exist_ok=True);assets=out/'images'
     if assets.exists(): shutil.rmtree(assets)
     assets.mkdir()
+    images=[]
+    if cover_bytes:
+        im=Image.open(io.BytesIO(cover_bytes));im.load()
+        if im.format!='JPEG': raise ValueError('The supplied cover must be a JPEG')
+        (assets/'cover.jpg').write_bytes(cover_bytes)
+        images.append({'file':'images/cover.jpg','width':im.width,'height':im.height})
     with zipfile.ZipFile(source) as z:
         root=ET.fromstring(z.read('word/document.xml'));paragraphs=root.findall('w:body/w:p',NS)
         if root.findall('.//w:tbl',NS) or root.findall('.//w:txbxContent',NS): raise ValueError('Review table or text-box content before conversion')
@@ -53,7 +60,7 @@ def build(source,out,source_date,story_end,chapter_titles=None):
         assert text(paragraphs[headings[0]])=='Prologue' and text(paragraphs[headings[-1]])=='Epilogue'
         assert story_end>headings[-1] and story_end<len(paragraphs)
         rels={r.get('Id'):r.get('Target') for r in ET.fromstring(z.read('word/_rels/document.xml.rels'))}
-        image_names={};images=[]
+        image_names={}
         for p in paragraphs[:story_end+1]:
             for b in p.findall('.//a:blip',NS):
                 rid=b.get('{'+NS['r']+'}embed');target=rels.get(rid,'')
@@ -121,4 +128,4 @@ def build(source,out,source_date,story_end,chapter_titles=None):
         report={'sourceSha256':edition_hash,'sourceDate':source_date,'sourceBytes':source.stat().st_size,'chapters':len(chapters),'numberedChapters':len(chapters)-2,'words':book['words'],'retainedTextParagraphs':len(kept),'images':len(images),'omittedPrintRules':removed_rules,'storyStartParagraph':headings[0],'storyEndParagraph':story_end,'nonStoryTrailingParagraphs':[i for i in range(story_end+1,len(paragraphs)) if text(paragraphs[i])],'commentsExcluded':True,'trackedInsertionsIncludedAsVisible':len(root.findall('.//w:ins',NS)),'epubBytes':(out/'wizards-bane.epub').stat().st_size}
         return report
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('source',type=Path);p.add_argument('output',type=Path);p.add_argument('--date',required=True);p.add_argument('--story-end',required=True,type=int);p.add_argument('--report',required=True,type=Path);p.add_argument('--chapter-titles',type=Path);a=p.parse_args();report=build(a.source,a.output,a.date,a.story_end,a.chapter_titles);a.report.write_text(json.dumps(report,indent=2));print(json.dumps(report,indent=2))
+    p=argparse.ArgumentParser();p.add_argument('source',type=Path);p.add_argument('output',type=Path);p.add_argument('--date',required=True);p.add_argument('--story-end',required=True,type=int);p.add_argument('--report',required=True,type=Path);p.add_argument('--chapter-titles',type=Path);p.add_argument('--cover',type=Path);a=p.parse_args();report=build(a.source,a.output,a.date,a.story_end,a.chapter_titles,a.cover);a.report.write_text(json.dumps(report,indent=2));print(json.dumps(report,indent=2))
