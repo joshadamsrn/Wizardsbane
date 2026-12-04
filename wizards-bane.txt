@@ -1927,6 +1927,14 @@ Samuel’s uneasiness swelled, coiling tight in his chest, but he forced his leg
 
 Along the front row, a handful of children his age sat stiffly, their faces pale with fear and uncertainty. Samuel took a steadying breath and walked forward, each step echoing louder than it should. He found an empty seat near the end of the row and sat down slowly, gripping the edge of the chair as though it might vanish beneath him.
 
+Samuel’s gaze moved down the row—and stopped. Stephen sat several seats away.
+
+“Stephen,” Samuel whispered. He lifted one hand, trying to catch his friend’s eye.
+
+Stephen did not acknowledge him. He sat hunched in his chair, his hands clenched around its edge and his eyes fixed on the altar. His face was pale, his stare wide and distant, as though fear had pulled him somewhere Samuel could not reach.
+
+Samuel tried once more, barely breathing his name, but Stephen never looked over. Seeing him like that frightened Samuel more than the silence. Stephen had always been quick to grin, quick to argue, quick to turn anything into a game. Now he looked lost inside himself.
+
 The air hung heavy with silence, thick and unmoving. Every creak of the old wooden floor and every whispered breath seemed to echo like thunder in a cathedral. The room felt more like a place of mourning than ceremony—somber, subdued, and utterly still.
 
 The doors at the back of the hall creaked shut as Gregori strode forward. He leaned in and murmured something to the old wizard, who gave a slow, deliberate nod.
@@ -2007,15 +2015,17 @@ Gregori nodded and promptly retrieved a small, leather-bound booklet from the po
 
 He gestured toward a guard stationed at the rear of the hall. The armored man stepped forward, addressed the girl with a short bow, and gently guided her toward a doorway behind the altar.
 
-Before the echoes of their departure had faded, Gregori had already ushered another child to the front. A boy, this time—his hands fidgeting at his sides as he struggled to meet the piercing gaze of Master Wyllt’s glowing blue eyes.
+Before the echoes of their departure had faded, Gregori had already ushered Stephen to the front. His hands fidgeted at his sides as he struggled to meet the piercing gaze of Master Wyllt’s glowing blue eyes.
 
 “Black,” The wizard huffed.
 
 Gregori didn’t so much as glance at his booklet. “Stephen,” he declared without pause, “you will report to Sir Ramos on the morrow to serve as a stonemason at the Quarry of Kopos.”
 
-A sharp intake of breath cut through the silence. Samuel didn’t turn, but he knew it had come from someone behind him—likely the boy’s mother. Everyone had heard the rumors. A quarry assignment never boded well—some whispered that it was a death sentence wrapped in duty.
+A sharp intake of breath cut through the silence. Samuel didn’t turn, but it had come from somewhere behind him—perhaps from Stephen’s family. Everyone had heard the rumors. A quarry assignment never boded well—some whispered that it was a death sentence wrapped in duty.
 
-The heavy footfalls of the guard returned, echoing across the chamber. He collected Stephen without a word and guided him through the dark doorway at the back, the boy’s shoulders already slumped beneath the weight of his future.
+Samuel’s stomach lurched. Stephen was supposed to be beside him in the Draken Forest, arguing over dragons and crooked stick armies—not being sent to a place where children disappeared. Samuel wanted to call out, to tell him he was not alone, but the words lodged in his throat.
+
+The heavy footfalls of the guard returned, echoing across the chamber. He collected Stephen without a word and guided him through the dark doorway at the back, his shoulders already slumped beneath the weight of his future. Samuel watched until the darkness swallowed his friend.
 
 Samuel’s attention shifted to the boy now standing before the wizard—Vincent, the well-dressed child he’d seen step down from the lavish carriage. The boy stood rigid, arms at his sides, but Samuel noticed something odd: Vincent didn’t seem to be looking through the pane at all. His eyes hovered somewhere just below it, as if the whole ritual bored him.
 
@@ -2228,7 +2238,7 @@ The Nollanian guard returned, his arms burdened with two heavy trunks and a youn
 
 Samuel scrambled to his feet and hauled the luggage over the cart’s edge, setting them down with a thud on the dusty floorboards.
 
-Once the trunks were in place, the guard turned a sharp eye on the other boy, who stood frozen with fear, his limbs trembling.
+Once the trunks were in place, the guard turned a sharp eye on Stephen, who stood frozen with fear, his limbs trembling.
 
 “Are you waiting for a special invitation?” the guard sneered.
 
@@ -2236,7 +2246,7 @@ Once the trunks were in place, the guard turned a sharp eye on the other boy, wh
 
 “Get in the cart!” the guard snapped.
 
-The boy clambered in without another word, his movements clumsy and panicked. He dropped onto the bench beside Samuel, shrinking into himself as if trying to disappear.
+Stephen clambered in without another word, his movements clumsy and panicked. He dropped onto the bench across from Samuel, shrinking into himself as if trying to disappear.
 
 “All right, let’s get moving!” the guard called out, swinging up onto the front bench beside the Koposian.
 
@@ -2244,13 +2254,21 @@ With a sharp flick of the reins, the cart lurched forward. The wheels groaned un
 
 In the back, the two boys shifted uncomfortably, trying to find their balance atop the gritty floor strewn with pebbles and dust. Each bump in the road sent small jolts through the wooden frame, and they braced themselves against the sides to avoid sliding into each other.
 
-Samuel studied the boy seated across from him—a thin, pale figure hunched over with arms wrapped tightly around his knees. In his trembling expression, Samuel saw a reflection of his own fear and uncertainty.
+Samuel stared at his friend. Stephen seemed smaller than he had in the forest, his pale face drawn and his arms wrapped tightly around his knees. In his trembling expression, Samuel saw a reflection of his own fear and uncertainty.
 
-“I’m Samuel,” he offered, extending a hand across the space between them.
+“Stephen?” Samuel said softly.
 
-The boy glanced at it, but made no move to take it. “I’m Stephen,” he mumbled, eyes cast down.
+Stephen’s eyes lifted slowly. For a moment, he only stared. Then a faint spark of recognition broke through the fear. “Sam,” he murmured.
 
-Samuel let his hand fall quietly back to his lap. The silence settled again like the dust around them. Stephen looked younger—smaller too—and clearly more frightened than he was. Something about the boy’s helplessness stirred something in Samuel, a quiet resolve. Maybe he could be brave, if even to help Stephen.
+Relief flashed through Samuel, followed just as quickly by dread. Stephen knew him, but he did not look like himself.
+
+Samuel shifted closer. “I tried to get your attention in there. Are you all right?”
+
+Stephen drew his arms tighter around his knees. “I don’t know,” he whispered. His gaze dropped to the floorboards again, and whatever brief recognition had surfaced vanished behind the same distant fear Samuel had seen in the drafting house.
+
+Samuel wanted to tell him they would be all right, but the promise felt like a lie. He was afraid too. They had been drafted to the worst place either of them could imagine—a quarry where children fell, vanished, or simply never came home. People in Rosewood spoke of Kopos like a death sentence.
+
+At least they were together. Samuel clung to that small comfort, though Stephen looked too lost in his fear to feel it.
 
 No one spoke as the cart creaked along the bumpy road. Overhead, thunder rolled across the sky like distant drums, and a light drizzle began to fall, softening the dust and soaking the boys’ cloaks.
 
@@ -2364,7 +2382,7 @@ The mysterious man said nothing, but stood and stretched his legs.
 
 “If you’re headin’ into Rothington,” the Koposian offered, gesturing toward a narrow fork in the road, “it’s just a short walk from here.”
 
-Stephen stirred at the mention of the town, blinking sleep from his eyes as he leaned forward, staring up the path with a longing expression. Samuel followed his gaze. There, nestled in the hills ahead, Rothington shimmered in the dark—its lanterns and torches flickering like fireflies scattered across a velvet slope. The warm glow seemed impossibly far from the cold, cramped world of the cart.
+Stephen stirred at the mention of the town, blinking sleep from his eyes as he leaned forward and stared up the path with a longing expression. Samuel followed his gaze. There, nestled in the hills ahead, Rothington shimmered in the dark—its lanterns and torches flickering like fireflies scattered across a velvet slope. The warm glow seemed impossibly far from the cold, cramped world of the cart.
 
 The guard grew impatient, his voice sharp and rising. “We ain’t goin’ into town. This is as close as we get!”
 
@@ -2410,7 +2428,7 @@ Ethan glanced over his shoulder at Samuel, his voice low and urgent. “Run and 
 
 Samuel sprinted into the shadows and took cover behind a tree. Crouching low, he peered through the rain-soaked darkness.
 
-Stephen remained rooted in place. Ethan turned to him, his voice calm but commanding as he shrugged off his heavy hooded cloak. “Go on, little man. I know you’re from Rothington. This is not your fight’.”
+Stephen remained rooted in place. Ethan turned to him, his voice calm but commanding as he shrugged off his heavy hooded cloak. “Go on, little man. I heard you’ve an uncle in Rothington. Get to him. He’ll help you. This is not your fight.”
 
 With fluid precision, Ethan drew a long dagger from the horizontal sheath at the small of his back. The blade caught the flickering torchlight as he stepped forward.
 
@@ -2420,7 +2438,7 @@ The two men glared after Stephen as he vanished into the dark road, their expres
 
 “You just made that boy’s life difficult,” the guard growled, tightening his grip on his sword.
 
-Ethan didn’t flinch. “He has nothing to do with this. He lives here in Rothington. You can fetch him and be on your way after you kill me.”
+Ethan didn’t flinch. “He has nothing to do with this. He has family here in Rothington. You can fetch him and be on your way after you kill me.”
 
 The guard gave a cold, barking laugh. “I’d be glad to silence that arrogant mouth of yours.”
 
@@ -4349,7 +4367,7 @@ Orin glared at his companion incredulously, “Why do you say that?”
 
 Orin chuckled. “I don’t think we’d be so lucky.”
 
-“Speaking of bad luck,” Aldrick said, a sly grin spreading across his face. "Did you hear about the Rothington boy?"
+“Speaking of bad luck,” Aldrick said, a sly grin spreading across his face. “Did you hear about that Rothington boy? The other draft runaway?”
 
 "Yeah, they sent him to Kopos," Orin replied.
 
@@ -5966,9 +5984,9 @@ Samuel brought his hand to the bump on his head, wincing slightly as he tried to
 
 “Stephen?” Samuel asked in bewilderment.
 
-The young boy from Rothington was sprawled on the ground across from Samuel gazing at him with a mixture of concern and confusion, clearly, just as surprised as Samuel.
+His friend from Rosewood was sprawled on the ground across from him, gazing at Samuel with a mixture of concern and confusion, clearly just as surprised as he was.
 
-The young boy’s eyes widened and his face cracked with a large grin. “Samuel!” Stephen exclaimed, bounding to his feet. “I can’t believe you’re here!”
+Stephen’s eyes widened and his face cracked with a large grin. “Samuel!” he exclaimed, bounding to his feet. “I can’t believe you’re here!”
 
 Samuel glared at Stephen in confusion. “I…I can’t believe you’re here! They didn’t make you go to the quarry?”
 
@@ -6097,7 +6115,7 @@ Finstra’s words struck him with a flash of anger. "Testing? Wait! Where's Step
 
 Master Finstra's brow furrowed in puzzlement. "Stephen? I’m afraid I don’t know who you’re talking about," he said, his voice tinged with concern.
 
-“My friend from Rothington!” Samuel said, unable to hold back his frustration. “Mistress Sage will know!
+“My friend Stephen—from Rosewood!” Samuel said, unable to hold back his frustration. “Mistress Sage will know!”
 
 “I’m sorry young man, but Mistress Sage is out on assignment.” Finstra continued. “I think you must have been dreaming.”
 
